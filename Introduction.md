@@ -1,4 +1,4 @@
-# Introduction
+# Intro
 
 Welcome to the makefileTutorials wiki!
 
